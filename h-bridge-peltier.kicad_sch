@@ -5952,7 +5952,7 @@
 	)
 	(global_label "GATE_3"
 		(shape output)
-		(at 190.246 48.26 0)
+		(at 190.246 51.562 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5962,7 +5962,7 @@
 		)
 		(uuid "1a8ff431-ddfc-4f06-9cb1-6c6d118384f2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.8835 48.26 0)
+			(at 199.8835 51.562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6414,7 +6414,7 @@
 	)
 	(global_label "GATE_4"
 		(shape output)
-		(at 190.246 51.562 0)
+		(at 190.246 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6424,7 +6424,7 @@
 		)
 		(uuid "fb420a8d-dae9-49c9-b53b-802d2b1090c5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.8835 51.562 0)
+			(at 199.8835 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
