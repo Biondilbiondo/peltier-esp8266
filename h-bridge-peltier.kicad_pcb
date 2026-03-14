@@ -15528,7 +15528,7 @@
 		(uuid "b50ce456-56f8-4d10-9e43-ae0ab994ee96")
 	)
 	(gr_text "+12V"
-		(at 196 149.5 0)
+		(at 190.75 149.5 0)
 		(layer "F.SilkS")
 		(uuid "0bcd4a0d-8375-4544-974e-7dc7de46f961")
 		(effects
@@ -15554,7 +15554,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 190.75 149.5 0)
+		(at 197.75 149.5 0)
 		(layer "F.SilkS")
 		(uuid "34726939-14e2-4dbb-aeb6-8c1bb32fa77b")
 		(effects
@@ -15658,7 +15658,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 179 149.5 0)
+		(at 185.5 149.5 0)
 		(layer "F.SilkS")
 		(uuid "9554d294-c8c3-45d8-bbba-5349eb668a27")
 		(effects
@@ -15697,7 +15697,7 @@
 		)
 	)
 	(gr_text "+12V"
-		(at 184.25 149.5 0)
+		(at 179 149.5 0)
 		(layer "F.SilkS")
 		(uuid "c145c56c-7049-4aea-90c0-6a9fb6d99294")
 		(effects
