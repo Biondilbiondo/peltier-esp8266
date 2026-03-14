@@ -4783,6 +4783,12 @@
 		(uuid "3ef5d807-5bbc-478c-b4bf-0e4aa0260075")
 	)
 	(junction
+		(at 256.54 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4001c1b8-93cb-48e7-81de-b20ebff123be")
+	)
+	(junction
 		(at 211.836 119.888)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4871,6 +4877,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f46f496c-37ad-41ea-875c-30c959a88e24")
+	)
+	(junction
+		(at 255.27 151.892)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f60dd58d-6b15-4bb3-a34a-145ac1d7daaa")
 	)
 	(junction
 		(at 76.454 76.708)
@@ -4978,7 +4990,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.364 151.892) (xy 256.032 151.892)
+			(xy 245.364 151.892) (xy 255.27 151.892)
 		)
 		(stroke
 			(width 0)
@@ -5095,6 +5107,16 @@
 			(type default)
 		)
 		(uuid "3785e48b-7903-4292-86b0-47afaecf2ff2")
+	)
+	(wire
+		(pts
+			(xy 255.27 151.892) (xy 256.032 151.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "486aef01-2528-4c30-bff0-2507c08344b9")
 	)
 	(wire
 		(pts
@@ -7557,6 +7579,75 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 255.27 140.462 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "226312c7-073a-499f-9096-52cbf515c1b9")
+		(property "Reference" "R21"
+			(at 261.112 140.462 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 258.572 140.462 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+			(at 253.492 140.462 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 255.27 140.462 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 255.27 140.462 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e2c3ef13-811a-4995-8315-88556e1640ae")
+		)
+		(pin "2"
+			(uuid "b82109fe-7ade-4bc0-af71-582ec1b64a94")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 76.454 72.898 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7839,6 +7930,217 @@
 			(project "h-bridge-peltier"
 				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 256.54 107.95 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2741e591-a51f-4fcb-83a8-604944cd3fac")
+		(property "Reference" "R20"
+			(at 262.382 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 259.842 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+			(at 254.762 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 256.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 256.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b52f45b7-5c17-464e-97bb-13dcbd8bba67")
+		)
+		(pin "2"
+			(uuid "db98fe3f-2348-48d2-88da-f150e7dbc449")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 104.14 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "280e1943-4465-4e2e-b793-2dcb8b8085ef")
+		(property "Reference" "#PWR041"
+			(at 256.54 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10398105-d2f6-4bb4-9502-7fd8cd951f74")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 255.27 148.082 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28a60d6e-9f7f-4490-a80a-ae669d721806")
+		(property "Reference" "D7"
+			(at 261.112 146.4945 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 258.572 146.4945 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm"
+			(at 255.27 148.082 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 255.27 148.082 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 255.27 148.082 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 255.27 148.082 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a1ea2027-0bfd-48ad-956b-8782ac826f12")
+		)
+		(pin "1"
+			(uuid "584da03f-a40e-462c-9ddd-491d9b5c13c5")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -10323,6 +10625,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 255.27 136.652 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8836bc8f-1c8c-4364-aa72-bd96f61d0224")
+		(property "Reference" "#PWR042"
+			(at 255.27 130.302 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 255.27 131.572 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 136.652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d6ac8c2-dd09-43d0-918a-4bdd317faa72")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Eurorack:GND")
 		(at 35.306 173.482 0)
 		(unit 1)
@@ -11961,6 +12328,83 @@
 			(project "h-bridge-peltier"
 				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 256.54 115.57 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf47ea2b-9a6b-41e9-b883-a75d780f8116")
+		(property "Reference" "D6"
+			(at 262.382 113.9825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 259.842 113.9825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm"
+			(at 256.54 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 256.54 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 256.54 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 256.54 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "626eb007-01a5-4d28-8b05-f8f7d75d2616")
+		)
+		(pin "1"
+			(uuid "29eec7be-4343-4382-be95-6901bd0e52a1")
+		)
+		(instances
+			(project "h-bridge-peltier"
+				(path "/abf45ad0-5fba-4b85-8361-19f34107cd88"
+					(reference "D6")
 					(unit 1)
 				)
 			)
